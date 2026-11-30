@@ -17,8 +17,7 @@
         
   $${\color{#a04367}     \space        \space the \space real! \space . . . real! ࣪  \space real!　﹒౿ ₎  ₎ \space me!}$$
   
-  $${\color{#fca3c6} (✿◠‿◠)   \space isnt   <img width="25" alt="note" src="https://github.com/user-attachments/assets/60d31bfe-5f36-4e80-9299-f29a755ad0e2" />
-    \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
+  $${\color{#fca3c6} (✿◠‿◠)   \space isnt   <img width="25" alt="note" src="https://github.com/user-attachments/assets/60d31bfe-5f36-4e80-9299-f29a755ad0e2" /> \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
  
  $${\color{#f7f4f7} thats \space right,   \space im \space made \space of    \space meat!' 𓏼  ׅ}$$
 
