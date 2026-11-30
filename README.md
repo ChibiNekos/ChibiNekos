@@ -3,7 +3,8 @@
 
 
 <details>
-  <summary> $${\color{#b06f86} \space  ࣪ ˖ cl ick　 \space 4 \space my  .˚\space 𝑙i nk𝑠 \space  ❛ᴗ❛ 　 ׅ  　 ·}$$ </summary>
+  <summary> <img width="40" alt="call me on the tel e phone " src="https://github.com/user-attachments/assets/dee59d59-7842-4249-bd0b-257a6102f66c" />
+ $${\color{#b06f86} \space  ࣪ ˖ cl ick　 \space 4 \space my  .˚\space 𝑙i nk𝑠 \space  ❛ᴗ❛ 　 ׅ  　 ·}$$ </summary>
 ///// dont 
 
 </details>
@@ -16,7 +17,8 @@
         
   $${\color{#a04367}     \space        \space the \space real! \space . . . real! ࣪  \space real!　﹒౿ ₎  ₎ \space me!}$$
   
-  $${\color{#fca3c6} (✿◠‿◠)   \space isnt       \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
+  $${\color{#fca3c6} (✿◠‿◠)   \space isnt   <img width="25" alt="note" src="https://github.com/user-attachments/assets/60d31bfe-5f36-4e80-9299-f29a755ad0e2" />
+    \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
  
  $${\color{#f7f4f7} thats \space right,   \space im \space made \space of    \space meat!' 𓏼  ׅ}$$
 
@@ -24,5 +26,4 @@
 </td>
 </tr>
 </table>
-<img width="300" alt="call meon the telephon e" src="https://github.com/user-attachments/assets/c2b3c695-e896-4764-a907-207e1a8d3fb8" />
 
