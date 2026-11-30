@@ -4,7 +4,11 @@
 
 <details>
   <summary> <img width="50" alt="Y oU CALLme on hte telephone" src="https://github.com/user-attachments/assets/26420b04-fc1a-4298-9a7a-b09f8897dab5" /> $${\color{#b06f86} \space  ࣪ ˖ cl ick　 \space 4 \space my  .˚\space 𝑙i nk𝑠 \space  ❛ᴗ❛ 　 ׅ  　 ·}$$ </summary>
-<img width="40" alt="PO POPOP" src="https://github.com/user-attachments/assets/063c5f0a-ec2f-4895-bd8c-7b46e174b0da" />
+<img width="40" alt="PO POPOP" src="https://github.com/user-attachments/assets/063c5f0a-ec2f-4895-bd8c-7b46e174b0da" /> 
+    $${\color{#fca3c6} (⸝⸝๑  ̫ ๑⸝⸝⸝)   \space sign  \space ata! \space n \space rea d \space rent r y! \space and \space prns.cc ! ׅ}$$
+  
+  [ata](https://rabbitta.atabook.org/) 
+
 </details>
 
 <table>
