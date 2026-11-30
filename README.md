@@ -3,7 +3,7 @@
 
 
 <details>
-  <summary> $${\color{#cfb8cc} \space  ࣪ ˖ cl ick　 \space 4 \space my  .˚\space 𝑙i nk𝑠 \space  ❛ᴗ❛ 　 ׅ  　 ·}$$ </summary>
+  <summary> $${\color{#b06f86} \space  ࣪ ˖ cl ick　 \space 4 \space my  .˚\space 𝑙i nk𝑠 \space  ❛ᴗ❛ 　 ׅ  　 ·}$$ </summary>
 ///// dont 
 
 </details>
@@ -11,14 +11,14 @@
 <table>
   <tr>
       <td>
-      $${\color{#c2b7ca} /ᐠ｡‸｡ᐟ\ \space ๋࣭ \space you \space realiz e d \space , , it \space haven't \space y ou ?   ׅ}$$
+      $${\color{#555252} /ᐠ｡‸｡ᐟ\ \space ๋࣭ \space you \space realiz e d \space , , it \space haven't \space y ou ?   ׅ}$$
 
         
-  $${\color{#e7c1cf}     \space        \space the \space real! \space . . . real! ࣪  \space real!　﹒౿ ₎  ₎ \space me!}$$
+  $${\color{#a04367}     \space        \space the \space real! \space . . . real! ࣪  \space real!　﹒౿ ₎  ₎ \space me!}$$
   
-  $${\color{#f2dbd3} (✿◠‿◠)   \space isnt       \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
+  $${\color{#fca3c6} (✿◠‿◠)   \space isnt       \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
  
- $${\color{#fffff1} thats \space right,   \space im \space made \space of    \space meat!' 𓏼  ׅ}$$
+ $${\color{#f7f4f7} thats \space right,   \space im \space made \space of    \space meat!' 𓏼  ׅ}$$
 
 
 </td>
