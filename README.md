@@ -27,4 +27,5 @@
 <img width="300" alt="an eater" src="https://github.com/user-attachments/assets/004437df-ebdb-4bbd-a22d-19efc37b2f4e" />
 
 <a href="https://hits.sh/GitHub.com/ChibiNekos/hits/"><img alt="Hits" src="https://hits.sh/GitHub.com/ChibiNekos/hits.svg?style=flat-square&label=%E0%AC%AA(%E0%B9%91%E1%B4%97%CD%88%CB%AC%E1%B4%97%CD%88)%E0%AC%93&extraCount=8753&color=fda6c8"/></a>
-   𑄝    $${\color{#ee80a8} bu n buns (¯▿¯)  ׅ}$$
+   𑄝    $${\color{#ee80a8} bu n buns (¯▿¯)  ׅ}$$ <img width="50" alt="sad" src="https://github.com/user-attachments/assets/95417f9b-7bd2-488a-9ace-92e0a0400996" />
+
